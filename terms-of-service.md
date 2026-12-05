@@ -2,7 +2,7 @@
 
 **Last updated:** 5 December 2026
 
-These terms apply to the BuildersHub Bot ("the Bot"), which handles rank-up submissions and reviews for the BuildersHub Discord server. The Bot is run by [YOUR NAME] ("we"). By using the Bot, you agree to these terms.
+These terms apply to the BuildersHub Bot ("the Bot"), which handles rank-up submissions and reviews for the BuildersHub Discord server. The Bot is run by Emil Pehlivan ("we"). By using the Bot, you agree to these terms.
 
 ## Rules
 
